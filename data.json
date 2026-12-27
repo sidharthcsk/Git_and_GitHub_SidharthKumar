@@ -1,9 +1,10 @@
 {
   "project": "Git and GitHub Flask Workflow",
-  "owner": "Sidharth Kumar",
+  "owner": "Sidharth Kumar - Main Branch",
   "tasks": [
     "Repository setup",
     "Branching and merging",
-    "Conflict resolution"
+    "Conflict resolution",
+    "Main branch update"
   ]
 }
