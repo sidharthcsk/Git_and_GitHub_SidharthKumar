@@ -13,3 +13,6 @@ python app.py
 ```
 
 Set `MONGO_URI` to a MongoDB connection string before using `/submittodoitem`.
+
+The initial project was created on the `sidharthkumar` branch and merged into
+`main` to practise the full repository workflow.
