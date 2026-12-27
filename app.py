@@ -20,5 +20,10 @@ def api():
         return jsonify(json.load(json_file))
 
 
+@app.route("/todo")
+def todo():
+    return render_template("todo.html")
+
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)), debug=True)
